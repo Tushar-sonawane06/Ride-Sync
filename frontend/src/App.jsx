@@ -9,6 +9,8 @@ import Home from "./pages/Home"
 import UserProtectedWrapper from "./pages/UserProtectedWrapper";
 import UserLogout from "./pages/UserLogout";
 import CaptainHome from "./pages/CaptainHome";
+import CaptainLogout from "./pages/CaptainLogout";
+import CaptainProtectedWrapper from "./pages/CaptainProtectWrapper";
 
 const App = () => {
   return (
@@ -24,17 +26,22 @@ const App = () => {
             <Home />
           </UserProtectedWrapper>
         } />
-        <Route path="/user/logout" element={
+        <Route path='/captain-home' element={
+          <CaptainProtectedWrapper>
+            <CaptainHome />
+          </CaptainProtectedWrapper>
+        }/>
+      </Routes>
+      <Route path="/user/logout" element={
           <UserProtectedWrapper>
             <UserLogout />
           </UserProtectedWrapper>
         } />
-        <Route path='/captain-home' element={
-          <UserProtectedWrapper>
-            <CaptainHome />
-          </UserProtectedWrapper>
-        }/>
-      </Routes>
+        <Route path="/captains/logout" element={
+          <CaptainProtectedWrapper>
+            <CaptainLogout />
+          </CaptainProtectedWrapper>
+        } />
     </div>
   )
 }
