@@ -11,6 +11,7 @@ import UserLogout from "./pages/UserLogout";
 import CaptainHome from "./pages/CaptainHome";
 import CaptainLogout from "./pages/CaptainLogout";
 import CaptainProtectedWrapper from "./pages/CaptainProtectWrapper";
+import Riding from "./pages/Riding";
 
 const App = () => {
   return (
@@ -42,6 +43,8 @@ const App = () => {
             <CaptainLogout />
           </CaptainProtectedWrapper>
         } />
+        <Route path='/riding' element={<Riding />}/>
+        
     </div>
   )
 }

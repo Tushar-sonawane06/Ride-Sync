@@ -22,7 +22,7 @@ const CaptainContext = ({children})=>{
     };
 
     return(
-        <CaptainDataContext.Provider value={{captain, setCaptain}}>
+        <CaptainDataContext.Provider value={{ value }}>
             {children}
         </CaptainDataContext.Provider>
     )
