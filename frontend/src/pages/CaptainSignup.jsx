@@ -157,7 +157,7 @@ const CaptainSignup = ()=>{
 
             </div>
             <div>
-                <p className='text-[10px] leading-tight'>
+                <p className='text-[10px] mt-6 leading-tight'>
                 This site is rotected by reCAPTCHA and the <span className='underline'>Google Privacy Policy</span> and <span className='underline'>Terms of Service</span> apply.
                 </p>
             </div>
